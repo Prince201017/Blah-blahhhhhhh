@@ -24,6 +24,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 
 - **DNS Timeout:** The server was found. It is simply taking the scenic route.
 
+- **Merge Conflict:** Both branches agreed to disagree, so the developer became the mediator.
+
 ## Frequently asked questions
 
 ### Is this serious?
