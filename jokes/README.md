@@ -22,6 +22,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 
 - **Password policy:** The password needs a symbol, a number, and one childhood memory you regret.
 
+- **DNS Timeout:** The server was found. It is simply taking the scenic route.
+
 ## Frequently asked questions
 
 ### Is this serious?
