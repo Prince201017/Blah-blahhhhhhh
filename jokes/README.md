@@ -16,6 +16,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 
 - **The Backup Plan:** The backup finished successfully. It backed up the wrong folder, but the confidence was impressive.
 
+- **Meeting Minutes:** The meeting lasted 60 minutes. The useful information took 11 seconds.
+
 ## Frequently asked questions
 
 ### Is this serious?
