@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11111b">
+  <meta name="description" content="A progress bar that almost finishes. Almost.">
+  <title>Infinite Loading Simulator — Blah Blahhhhhhh</title>
+  <link rel="stylesheet" href="loading-lab.css">
+  <script src="loading-lab.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <nav class="nav">
+      <a href="index.html">← Back to the blah</a>
+      <span class="lab-tag">BLAH LAB / 002</span>
+    </nav>
+
+    <section class="content">
+      <p class="eyebrow">ADVANCED PROCRASTINATION TECHNOLOGY</p>
+      <h1>Almost<br><span>there.</span></h1>
+      <p class="intro">A realistic simulation of a task that is nearly complete, has been nearly complete for hours, and will remain nearly complete indefinitely.</p>
+
+      <section class="panel" aria-labelledby="sim-title">
+        <div class="panel-top">
+          <div>
+            <p class="eyebrow">CURRENT OPERATION</p>
+            <h2 id="sim-title">Loading important nothing…</h2>
+          </div>
+          <span class="live"><i></i> LIVE SIMULATION</span>
+        </div>
+
+        <div class="progress-meta">
+          <span id="progress-label">Preparing excuses</span>
+          <strong id="progress-number">0.0%</strong>
+        </div>
+        <div class="track" id="progress-track" role="progressbar" aria-label="Fake loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="fill" id="progress-fill"></div>
+        </div>
+
+        <p class="status" id="status" aria-live="polite">Waiting for absolutely no reason.</p>
+        <div class="controls">
+          <button class="primary" id="start-button" type="button">Start loading</button>
+          <button class="secondary" id="reset-button" type="button">Reset</button>
+        </div>
+        <p class="footnote">Disclaimer: this simulator does not load, download, calculate, or accomplish anything.</p>
+      </section>
+
+      <div class="facts">
+        <div><strong>99.7%</strong><span>Maximum confidence</span></div>
+        <div><strong>∞</strong><span>Estimated time remaining</span></div>
+        <div><strong>0</strong><span>Tasks completed</span></div>
+      </div>
+    </section>
+
+    <footer>Blah Labs · Making almost-finished things since just now.</footer>
+  </main>
+</body>
+</html>
