@@ -12,6 +12,7 @@ Welcome, researcher. Your application has been received and ignored in the order
 - **Infinite Meeting:** This meeting could have been an email. The email could have been nothing.
 - **The Final Update:** Nothing changed. Everything is somehow different.
 - **Professional Procrastination:** The report will be ready tomorrow. We have not specified which tomorrow.
+- **Cache of the Day:** We cleared the cache, and now the bug has somewhere new to hide.
 
 ## Frequently asked questions
 
