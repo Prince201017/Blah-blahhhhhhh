@@ -18,6 +18,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 
 - **Meeting Minutes:** The meeting lasted 60 minutes. The useful information took 11 seconds.
 
+- **CSS alignment:** The div is centered emotionally, not geometrically.
+
 ## Frequently asked questions
 
 ### Is this serious?
