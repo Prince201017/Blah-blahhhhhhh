@@ -20,6 +20,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 
 - **CSS alignment:** The div is centered emotionally, not geometrically.
 
+- **Password policy:** The password needs a symbol, a number, and one childhood memory you regret.
+
 ## Frequently asked questions
 
 ### Is this serious?
