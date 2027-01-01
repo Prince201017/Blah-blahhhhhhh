@@ -14,6 +14,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 - **Professional Procrastination:** The report will be ready tomorrow. We have not specified which tomorrow.
 - **Cache of the Day:** We cleared the cache, and now the bug has somewhere new to hide.
 
+- **The Backup Plan:** The backup finished successfully. It backed up the wrong folder, but the confidence was impressive.
+
 ## Frequently asked questions
 
 ### Is this serious?
