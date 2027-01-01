@@ -12,17 +12,22 @@ This repository exists to answer one important question:
 
 Open [the Blah Generator](index.html) in a browser and generate a fresh, scientifically questionable blah statement. No account, build step, server, or dependency required.
 
+## The Infinite Loading Simulator
+
+Open [the Infinite Loading Simulator](loading-lab.html) to experience a progress bar that confidently approaches completion and then questions its life choices. Start, pause, and reset the simulation. No actual work is performed.
+
 ## Repository departments
 
 - [Jokes & Research](jokes/README.md) — peer-reviewed nonsense (peer review conducted by one rubber duck).
 - [The Blah Generator](index.html) — a tiny tool for producing premium-grade blah.
+- [The Infinite Loading Simulator](loading-lab.html) — a laboratory for progress that never quite finishes.
 - [Original blah notes](Nano%20blaahh) — the ancient scrolls from which this project emerged.
 
 ## Run it
 
 1. Download or clone this repository.
-2. Open `index.html` in any modern browser.
-3. Press **Generate blah**.
+2. Open `index.html` or `loading-lab.html` in any modern browser.
+3. Press the buttons.
 4. Reconsider your priorities.
 
 ## Project principles
