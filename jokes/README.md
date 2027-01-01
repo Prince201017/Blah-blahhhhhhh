@@ -26,6 +26,8 @@ Welcome, researcher. Your application has been received and ignored in the order
 
 - **Merge Conflict:** Both branches agreed to disagree, so the developer became the mediator.
 
+- **Two-Factor Authentication:** The login asked for proof twice and still said it needed a moment to think.
+
 ## Frequently asked questions
 
 ### Is this serious?
